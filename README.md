@@ -1,8 +1,25 @@
-# MatPCR — code repository
+# Physics as the Label for Measuring and Correcting Materials Reasoning in Multimodal Models
+
+<p>
+  <a href="https://www.hasankurban.com/">Hasan Kurban</a>,
+  <a href="https://www.linkedin.com/in/rasulkhanbayov/">Rasul Khanbayov</a>,
+  Mustafa Kurban
+</p>
+
+<p><strong>Published in <a href="https://doi.org/10.1016/j.knosys.2026.117295"><em>Knowledge-Based Systems</em></a>, vol. 355 (2027)</strong></p>
+
+<p>
+  📄 <a href="https://doi.org/10.1016/j.knosys.2026.117295"><strong>Paper (KBS)</strong></a> ·
+  📝 <a href="https://arxiv.org/abs/2609.12181"><strong>arXiv</strong></a> ·
+  🤗 <a href="https://huggingface.co/rasulkhanbayov/matpcr-verifier"><strong>Verifier (Hugging Face)</strong></a> ·
+  🗂️ <a href="https://doi.org/10.5281/zenodo.21829643"><strong>Data (Zenodo)</strong></a>
+</p>
+
+This repository contains the code for **MatPCR**, a label-free benchmark that checks whether the physical quantities a model states while reasoning about materials data obey established physical constraints, together with the **Physical-Consistency Rate (PCR)** metric, **Constraint-Grounded Self-Verification (CGSV)**, and the training code for the open verifier.
 
 ## Abstract
 
-Vision-language and language models increasingly interpret materials data, yet benchmarks report that they hallucinate invalid properties and violate physical law. Evaluation matches final answers to scarce human labels, while discovery agents verify final proposals or density functional theory (DFT) execution. Neither measures the physical consistency of a model's reasoning chain. Materials data carries its own physics, making a large class of materials reasoning verifiable without annotation. We introduce MatPCR, a label-free benchmark whose programmatic oracles check diffraction geometry through Bragg's law, scale bars, spectral peaks, and DFT-grounded stability, metallicity and property magnitude. We define the Physical-Consistency Rate over image and structure inputs; introduce Constraint-Grounded Self-Verification, an agentic loop whose gain survives self-refinement and equal-compute re-prompting controls; release an open verifier useful in distribution but near chance on all six held-out constraint types; and derive an exact identity for how oracle error displaces the reported rate.
+Vision-language and language models increasingly interpret materials data, yet most benchmarks score final answers rather than whether the quantities a model states while reasoning obey established physical constraints. We introduce MatPCR, a label-free benchmark that uses six programmatic oracle families spanning diffraction geometry, microscopy scale, Raman peak structure, and Materials Project-grounded checks of near-hull stability, computed band-gap class, and net magnetization to test the physical admissibility of each checkable quantity a reasoning chain states, summarized as the Physical-Consistency Rate (PCR). The oracles are necessary-condition checks; their precision is audited by human review with interval estimates, and their recall on real responses is not assumed. Across nine models and 4,334 checkable records, overall PCR ranges from 0.556 to 0.778, and paired item-level tests separate only differences larger than about 0.07. Constraint-Grounded Self-Verification reduces oracle-detected violations in all four tested models; paired before-after scoring shows that it also raises answer correctness, but that most revisions which clear the oracle move to an admissible rather than an exact value. An open verifier reaches ROC AUC = 0.850 in distribution, varies strongly across constraint families, and does not transfer at a useful level to any held-out constraint family. An exact identity quantifies how oracle error displaces the reported PCR.
 
 ## Contents
 
@@ -56,3 +73,18 @@ and `exp31_si_tables.py --out <file>` regenerate the corresponding tables from t
 `mp_polymorphs.json`). `exp29` and `exp30` make paid API calls; their outputs are in the Zenodo
 record. Scripts that query models need an OpenRouter key (`OPENROUTER_API_KEY`), and
 `mp_fetch_reference_data.py` / `exp28 --query` need a Materials Project key (`MP_API_KEY`).
+
+## Citation
+
+```bibtex
+@article{kurban2027matpcr,
+  title={Physics as the label for measuring and correcting materials reasoning in multimodal models},
+  author={Kurban, Hasan and Khanbayov, Rasul and Kurban, Mustafa},
+  journal={Knowledge-Based Systems},
+  volume={355},
+  pages={117295},
+  year={2027},
+  publisher={Elsevier},
+  doi={10.1016/j.knosys.2026.117295}
+}
+```
