@@ -15,6 +15,8 @@
   🗂️ <a href="https://doi.org/10.5281/zenodo.21829643"><strong>Data (Zenodo)</strong></a>
 </p>
 
+<img src="assets/overview.jpg" width="100%">
+
 This repository contains the code for **MatPCR**, a label-free benchmark that checks whether the physical quantities a model states while reasoning about materials data obey established physical constraints, together with the **Physical-Consistency Rate (PCR)** metric, **Constraint-Grounded Self-Verification (CGSV)**, and the training code for the open verifier.
 
 ## Abstract
