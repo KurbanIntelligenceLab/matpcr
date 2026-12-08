@@ -45,8 +45,13 @@ Vision-language and language models increasingly interpret materials data, yet m
 
 ## Data and weights
 
-- MatPCR items, model responses, oracle labels and reference values with provenance:
-  Zenodo, https://doi.org/10.5281/zenodo.21829643 (always resolves to the latest version).
+- MatPCR items, model responses, oracle labels and reference values with provenance, on Zenodo
+  (all versions: https://doi.org/10.5281/zenodo.21829643). **Both versions are needed:**
+  - [v1.0](https://doi.org/10.5281/zenodo.21829644): the 37 original files (main PCR sweep, CGSV,
+    accuracy, verifier and oracle fired-case results, first-annotator review exports, `mp_provenance.json`);
+  - [v2.0 (camera-ready)](https://doi.org/10.5281/zenodo.24430524): the files added for the published
+    version (`exp21`–`exp41`, `mp_reference_batch.jsonl`, `mp_polymorphs.json`, `human_review_R1.zip`,
+    `analysis_logs_R1.zip`, …).
 - The 13 verifier adapters (LoRA on `Qwen2.5-0.5B-Instruct`):
   https://huggingface.co/rasulkhanbayov/matpcr-verifier
 - Raw third-party data (opXRD, NFFA-EUROPE, RRUFF, Materials Project) is not redistributed here;
@@ -57,7 +62,7 @@ Vision-language and language models increasingly interpret materials data, yet m
 **Environment.** `pip install -r requirements-lock.txt`. `pytesseract` also needs the `tesseract`
 binary (for example `conda install -c conda-forge tesseract`).
 
-**Placement.** Download the Zenodo record, then:
+**Placement.** Download **both** Zenodo versions ([v1.0](https://doi.org/10.5281/zenodo.21829644) and [v2.0](https://doi.org/10.5281/zenodo.24430524)), then:
 
 - put every `*.json`, `*.jsonl` and review `*.txt` file into `experiments/`
   (the four `*_halfB_review_2026-08-06.txt`, `xrd.txt` and `sem.txt` go in the repository root);
