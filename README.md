@@ -2,8 +2,8 @@
 
 <p>
   <a href="https://www.hasankurban.com/">Hasan Kurban</a>,
-  <a href="https://www.linkedin.com/in/rasulkhanbayov/">Rasul Khanbayov</a>,
-  Mustafa Kurban
+  <a href="https://www.rasulkhanbayov.github.io/">Rasul Khanbayov</a>,
+  <a href="https://www.linkedin.com/in/mustafa-kurban-9ba46480/">Mustafa Kurban</a>,
 </p>
 
 <p><strong>Published in <a href="https://doi.org/10.1016/j.knosys.2026.117295"><em>Knowledge-Based Systems</em></a>, vol. 355 (2027)</strong></p>
