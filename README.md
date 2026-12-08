@@ -2,8 +2,8 @@
 
 <p>
   <a href="https://www.hasankurban.com/">Hasan Kurban</a>,
-  <a href="https://www.rasulkhanbayov.github.io/">Rasul Khanbayov</a>,
-  <a href="https://www.linkedin.com/in/mustafa-kurban-9ba46480/">Mustafa Kurban</a>,
+    <a href="https://rasulkhanbayov.github.io/">Rasul Khanbayov</a>,
+  <a href="https://www.linkedin.com/in/mustafa-kurban-9ba46480/">Mustafa Kurban</a>
 </p>
 
 <p><strong>Published in <a href="https://doi.org/10.1016/j.knosys.2026.117295"><em>Knowledge-Based Systems</em></a>, vol. 355 (2027)</strong></p>
@@ -15,7 +15,7 @@
   🗂️ <a href="https://doi.org/10.5281/zenodo.21829643"><strong>Data (Zenodo)</strong></a>
 </p>
 
-<img src="assets/overview.jpg" width="60%">
+<img src="assets/overview.jpg" alt="MatPCR overview" width="60%">
 
 This repository contains the code for **MatPCR**, a label-free benchmark that checks whether the physical quantities a model states while reasoning about materials data obey established physical constraints, together with the **Physical-Consistency Rate (PCR)** metric, **Constraint-Grounded Self-Verification (CGSV)**, and the training code for the open verifier.
 
