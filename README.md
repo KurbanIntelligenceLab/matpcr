@@ -76,6 +76,12 @@ and `exp31_si_tables.py --out <file>` regenerate the corresponding tables from t
 record. Scripts that query models need an OpenRouter key (`OPENROUTER_API_KEY`), and
 `mp_fetch_reference_data.py` / `exp28 --query` need a Materials Project key (`MP_API_KEY`).
 
+## License
+
+- **Code:** MIT, see [`LICENSE`](LICENSE).
+- **Data** (Zenodo record): CC-BY-4.0.
+- **Verifier adapters** (Hugging Face): MIT.
+
 ## Citation
 
 ```bibtex
